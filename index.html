@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>FitFever | Redefine Yourself</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Sharp:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet" />
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: "#D0FD3E", // Electric Lime - Trending in Fitness
+              brandDark: "#a7cc30",
+              dark: "#050505",
+              surface: "#121212",
+              surfaceHighlight: "#1E1E1E"
+            },
+            fontFamily: {
+              heading: ["Anton", "sans-serif"],
+              body: ["Manrope", "sans-serif"],
+            },
+            backgroundImage: {
+                'hero-pattern': "linear-gradient(to bottom, rgba(5,5,5,0.3), rgba(5,5,5,1)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070&auto=format&fit=crop')",
+            }
+          },
+        },
+      };
+    </script>
+
+    <style>
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #050505; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #D0FD3E; }
+
+        /* Marquee Animation */
+        .marquee-container { overflow: hidden; white-space: nowrap; position: relative; }
+        .marquee-content { display: inline-block; animation: marquee 20s linear infinite; }
+        @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+        
+        /* Text Outline */
+        .text-outline {
+            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.2);
+            color: transparent;
+        }
+        
+        /* Custom Button Hover */
+        .btn-glow:hover {
+            box-shadow: 0 0 20px #D0FD3E;
+        }
+    </style>
+</head>
+<body class="bg-dark text-white font-body overflow-x-hidden selection:bg-brand selection:text-dark">
+
+    <nav class="fixed top-0 w-full z-50 px-6 py-4 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto flex justify-between items-center backdrop-blur-md bg-dark/50 border border-white/5 rounded-full px-6 py-3">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-brand rounded flex items-center justify-center text-dark font-bold text-xl">F</div>
+                <span class="font-heading text-2xl tracking-wide">FITFEVER</span>
+            </div>
+            
+            <div class="hidden md:flex gap-8 text-sm font-semibold text-gray-400">
+                <a href="#" class="hover:text-brand transition">Programs</a>
+                <a href="#" class="hover:text-brand transition">Trainers</a>
+                <a href="#" class="hover:text-brand transition">Membership</a>
+            </div>
+
+            <a href="#" class="bg-white text-dark font-bold px-6 py-2 rounded-full hover:bg-brand transition duration-300 text-sm">
+                Join Now
+            </a>
+        </div>
+    </nav>
+
+    <header class="relative h-screen flex items-center justify-center bg-hero-pattern bg-cover bg-center bg-fixed bg-no-repeat">
+        <div class="container mx-auto px-6 relative z-10 pt-20">
+            <div class="max-w-4xl">
+                <div class="flex items-center gap-3 mb-4" data-aos="fade-right">
+                    <span class="h-[2px] w-12 bg-brand"></span>
+                    <span class="text-brand font-bold tracking-[0.2em] uppercase text-sm">Welcome to the future</span>
+                </div>
+                
+                <h1 class="text-7xl md:text-9xl font-heading leading-[0.9] mb-8 uppercase" data-aos="fade-up" data-aos-delay="100">
+                    Sculpt <br>
+                    <span class="text-outline">Your</span> <span class="text-brand">Legacy</span>
+                </h1>
+                
+                <p class="text-gray-400 text-lg md:text-xl max-w-xl mb-10 leading-relaxed" data-aos="fade-up" data-aos-delay="200">
+                    Forget average. FitFever is the elite training ground for those who demand more from their bodies and their lives.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4" data-aos="fade-up" data-aos-delay="300">
+                    <a href="#" class="bg-brand text-dark font-extrabold py-4 px-10 rounded-full btn-glow transition transform hover:-translate-y-1 text-center">
+                        START FREE TRIAL
+                    </a>
+                    <a href="#" class="border border-white/20 hover:border-brand hover:text-brand text-white font-bold py-4 px-10 rounded-full transition text-center backdrop-blur-sm">
+                        VIEW SCHEDULE
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute bottom-10 right-0 md:right-10 bg-surfaceHighlight/80 backdrop-blur-md p-6 border-l-4 border-brand max-w-xs hidden md:block" data-aos="fade-left">
+            <p class="text-2xl font-heading text-white mb-1">500+</p>
+            <p class="text-gray-400 text-xs uppercase tracking-wider">Active Members</p>
+            <div class="mt-4 flex -space-x-3">
+                <img class="w-10 h-10 rounded-full border-2 border-surface" src="https://i.pravatar.cc/100?img=1" alt="">
+                <img class="w-10 h-10 rounded-full border-2 border-surface" src="https://i.pravatar.cc/100?img=2" alt="">
+                <img class="w-10 h-10 rounded-full border-2 border-surface" src="https://i.pravatar.cc/100?img=3" alt="">
+                <div class="w-10 h-10 rounded-full border-2 border-surface bg-gray-700 flex items-center justify-center text-xs font-bold">+99</div>
+            </div>
+        </div>
+    </header>
+
+    <div class="bg-brand py-4 border-y-4 border-black rotate-1 scale-105 z-20 relative">
+        <div class="marquee-container">
+            <div class="marquee-content text-dark font-heading text-4xl md:text-6xl uppercase flex gap-12 items-center">
+                <span>Power</span> <span>•</span> <span>Endurance</span> <span>•</span> <span>Community</span> <span>•</span> <span>Strength</span> <span>•</span>
+                <span>Power</span> <span>•</span> <span>Endurance</span> <span>•</span> <span>Community</span> <span>•</span> <span>Strength</span> <span>•</span>
+                <span>Power</span> <span>•</span> <span>Endurance</span> <span>•</span> <span>Community</span> <span>•</span> <span>Strength</span> <span>•</span>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <section class="py-24 px-6 bg-dark relative overflow-hidden">
+            <div class="absolute top-1/4 left-0 w-[500px] h-[500px] bg-brand/5 rounded-full blur-[100px] -translate-x-1/2"></div>
+
+            <div class="container mx-auto">
+                <div class="grid md:grid-cols-2 gap-16 items-center">
+                    <div class="relative" data-aos="fade-right">
+                        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=2070&auto=format&fit=crop" class="rounded-3xl shadow-2xl grayscale hover:grayscale-0 transition duration-700 z-10 relative object-cover h-[600px] w-full" alt="Trainer">
+                        <div class="absolute -bottom-6 -right-6 w-full h-full border-2 border-brand/30 rounded-3xl -z-0"></div>
+                    </div>
+                    
+                    <div data-aos="fade-left">
+                        <h2 class="text-5xl md:text-7xl font-heading uppercase mb-6">Not Just <br><span class="text-brand">Another Gym</span></h2>
+                        <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+                            We don't believe in "maintenance." We believe in evolution. Our facility in Montfoort is designed with one goal: to provide the ultimate environment for physical transformation.
+                        </p>
+                        
+                        <div class="grid grid-cols-2 gap-6 mb-10">
+                            <div class="bg-surfaceHighlight p-6 rounded-2xl border border-white/5 hover:border-brand/50 transition group">
+                                <span class="material-symbols-sharp text-brand text-4xl mb-4 group-hover:scale-110 transition-transform block">ecg_heart</span>
+                                <h3 class="font-bold text-xl mb-1">Science Based</h3>
+                                <p class="text-sm text-gray-500">Training protocols backed by data.</p>
+                            </div>
+                            <div class="bg-surfaceHighlight p-6 rounded-2xl border border-white/5 hover:border-brand/50 transition group">
+                                <span class="material-symbols-sharp text-brand text-4xl mb-4 group-hover:scale-110 transition-transform block">groups</span>
+                                <h3 class="font-bold text-xl mb-1">Wolf Pack</h3>
+                                <p class="text-sm text-gray-500">A community that pushes you.</p>
+                            </div>
+                        </div>
+
+                        <a href="#" class="inline-flex items-center text-brand font-bold hover:text-white transition group">
+                            LEARN ABOUT OUR PHILOSOPHY 
+                            <span class="material-symbols-sharp ml-2 group-hover:translate-x-2 transition">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 px-6 bg-surface">
+            <div class="container mx-auto">
+                <div class="flex justify-between items-end mb-16">
+                    <div>
+                        <span class="text-brand font-bold tracking-widest uppercase text-sm">Our Programs</span>
+                        <h2 class="text-4xl md:text-6xl font-heading uppercase mt-2">Choose Your <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand to-white">Battle</span></h2>
+                    </div>
+                    <div class="hidden md:block">
+                        <button class="w-12 h-12 rounded-full border border-gray-600 flex items-center justify-center hover:bg-white hover:text-black transition"><span class="material-symbols-sharp">arrow_back</span></button>
+                        <button class="w-12 h-12 rounded-full border border-gray-600 flex items-center justify-center hover:bg-white hover:text-black transition ml-2"><span class="material-symbols-sharp">arrow_forward</span></button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 md:grid-rows-2 gap-4 h-auto md:h-[600px]">
+                    <div class="md:col-span-2 md:row-span-2 relative group rounded-3xl overflow-hidden cursor-pointer" data-aos="zoom-in">
+                        <img src="https://images.unsplash.com/photo-1594737625785-a6cbdabd333c?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 opacity-60 group-hover:opacity-40">
+                        <div class="absolute bottom-0 left-0 p-8 w-full bg-gradient-to-t from-black via-black/80 to-transparent">
+                            <h3 class="text-4xl font-heading uppercase text-white mb-2">Cross Training</h3>
+                            <p class="text-gray-300 max-w-md opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition duration-500">High intensity functional movement to build true athleticism.</p>
+                        </div>
+                    </div>
+
+                    <div class="md:col-span-1 md:row-span-1 relative group rounded-3xl overflow-hidden cursor-pointer" data-aos="zoom-in" data-aos-delay="100">
+                         <img src="https://images.unsplash.com/photo-1579758629938-03607ccdbaba?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 opacity-60 group-hover:opacity-40">
+                         <div class="absolute bottom-0 left-0 p-6 bg-gradient-to-t from-black to-transparent w-full">
+                            <h3 class="text-2xl font-heading uppercase text-white">Powerlifting</h3>
+                        </div>
+                    </div>
+
+                    <div class="md:col-span-1 md:row-span-1 bg-brand rounded-3xl p-8 flex flex-col justify-between group cursor-pointer hover:bg-white transition duration-300" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="w-12 h-12 bg-black/10 rounded-full flex items-center justify-center text-dark group-hover:bg-brand/20">
+                            <span class="material-symbols-sharp">fitness_center</span>
+                        </div>
+                        <div>
+                            <h3 class="text-3xl font-heading uppercase text-dark mb-2">Open Gym</h3>
+                            <p class="text-dark/70 text-sm font-semibold group-hover:text-dark">Access state of the art equipment on your own time.</p>
+                        </div>
+                        <div class="w-full h-[1px] bg-dark/10"></div>
+                        <div class="flex justify-between items-center text-dark font-bold">
+                            <span>Join Now</span>
+                            <span class="material-symbols-sharp group-hover:translate-x-1 transition">arrow_forward</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 px-6 relative bg-dark">
+             <div class="container mx-auto max-w-5xl">
+                <div class="bg-surfaceHighlight rounded-[3rem] p-8 md:p-16 relative overflow-hidden border border-white/5" data-aos="fade-up">
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-brand/20 blur-[80px]"></div>
+
+                    <div class="relative z-10 text-center">
+                        <h2 class="text-4xl md:text-6xl font-heading uppercase mb-6">Start Your <span class="text-brand">Evolution</span></h2>
+                        <p class="text-gray-400 text-lg mb-10 max-w-2xl mx-auto">
+                            Don't wait for the "right time." The right time is now. Book your free trial session and experience the difference.
+                        </p>
+                        
+                        <div class="bg-dark p-2 rounded-full inline-flex flex-col md:flex-row gap-2 max-w-3xl w-full mx-auto border border-white/10">
+                            <input type="text" placeholder="Your Name" class="bg-transparent text-white px-6 py-3 focus:outline-none w-full md:w-auto flex-1">
+                            <input type="email" placeholder="Email Address" class="bg-transparent text-white px-6 py-3 focus:outline-none w-full md:w-auto flex-1 border-t md:border-t-0 md:border-l border-white/10">
+                            <button class="bg-brand hover:bg-white text-dark font-bold rounded-full px-8 py-3 transition duration-300">
+                                CLAIM FREE PASS
+                            </button>
+                        </div>
+                        <p class="text-gray-500 text-xs mt-4">Limited spots available for November.</p>
+                    </div>
+                </div>
+             </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-black pt-20 pb-10 border-t border-white/10">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-start gap-12 mb-16">
+                <div class="max-w-xs">
+                    <span class="text-3xl font-heading text-white tracking-wider mb-6 block">FITFEVER</span>
+                    <p class="text-gray-500 mb-6">
+                        Gymstraat 1, 3417 XX Montfoort<br>
+                        The Netherlands
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center text-gray-400 hover:bg-brand hover:text-dark hover:border-brand transition">IG</a>
+                        <a href="#" class="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center text-gray-400 hover:bg-brand hover:text-dark hover:border-brand transition">FB</a>
+                        <a href="#" class="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center text-gray-400 hover:bg-brand hover:text-dark hover:border-brand transition">YT</a>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-12 w-full md:w-auto">
+                    <div>
+                        <h4 class="text-white font-bold mb-4">Explore</h4>
+                        <ul class="space-y-2 text-gray-500 text-sm">
+                            <li><a href="#" class="hover:text-brand transition">About</a></li>
+                            <li><a href="#" class="hover:text-brand transition">Classes</a></li>
+                            <li><a href="#" class="hover:text-brand transition">Trainers</a></li>
+                            <li><a href="#" class="hover:text-brand transition">Pricing</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-bold mb-4">Legal</h4>
+                        <ul class="space-y-2 text-gray-500 text-sm">
+                            <li><a href="#" class="hover:text-brand transition">Privacy</a></li>
+                            <li><a href="#" class="hover:text-brand transition">Terms</a></li>
+                            <li><a href="#" class="hover:text-brand transition">Waiver</a></li>
+                        </ul>
+                    </div>
+                     <div>
+                        <h4 class="text-white font-bold mb-4">Hours</h4>
+                        <ul class="space-y-2 text-gray-500 text-sm">
+                            <li class="flex justify-between w-32"><span>M-F</span> <span>06:00-22:00</span></li>
+                            <li class="flex justify-between w-32"><span>S-S</span> <span>08:00-18:00</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/5 pt-8 text-center md:text-left flex flex-col md:flex-row justify-between items-center text-gray-600 text-xs">
+                <p>&copy; 2024 FitFever Gym. All rights reserved.</p>
+                <p>Designed for Greatness.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100,
+            easing: 'ease-out-cubic'
+        });
+
+        // Simple Navbar transparency toggle
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('py-2');
+                navbar.classList.remove('py-4');
+            } else {
+                navbar.classList.add('py-4');
+                navbar.classList.remove('py-2');
+            }
+        });
+    </script>
+</body>
+</html>
